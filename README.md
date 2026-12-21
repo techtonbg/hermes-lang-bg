@@ -49,7 +49,7 @@ For the Python core, `display.language: bg` takes effect on the next CLI start /
 ### Manually
 
 ```bash
-git clone https://github.com/<OWNER>/hermes-lang-bg ~/.hermes/plugins/hermes-lang-bg
+git clone https://github.com/techtonbg/hermes-lang-bg ~/.hermes/plugins/hermes-lang-bg
 hermes config set display.language bg
 ```
 
@@ -81,10 +81,6 @@ hermes plugins update hermes-lang-bg
 - No network calls, no background processes, no credentials, no telemetry, no files read outside
   the plugin directory.
 - No runtime overrides of Hermes core; the only manifest declaration is `provides_locales`.
-
-## Publishing / contributing
-
-Step-by-step GitHub publishing instructions (in Bulgarian): [docs/PUBLISH.md](docs/PUBLISH.md).
 Translation glossary: [docs/GLOSSARY.md](docs/GLOSSARY.md). QA checklist: [docs/QA.md](docs/QA.md).
 Catalog entry draft for the Hermes plugin catalog PR: [docs/catalog-entry.yaml](docs/catalog-entry.yaml).
 
