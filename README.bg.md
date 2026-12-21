@@ -37,7 +37,7 @@
 ### От GitHub (препоръчително)
 
 ```bash
-hermes plugins install https://github.com/<OWNER>/hermes-lang-bg
+hermes plugins install https://github.com/techtonbg/hermes-lang-bg
 hermes config set display.language bg
 ```
 
@@ -48,7 +48,7 @@ hermes config set display.language bg
 ### Ръчно
 
 ```bash
-git clone https://github.com/<OWNER>/hermes-lang-bg ~/.hermes/plugins/hermes-lang-bg
+git clone https://github.com/techtonbg/hermes-lang-bg ~/.hermes/plugins/hermes-lang-bg
 hermes config set display.language bg
 ```
 
@@ -82,12 +82,9 @@ hermes plugins update hermes-lang-bg
 - Без замяна на функции на ядрото на Hermes; единствената декларация в манифеста е
   `provides_locales`.
 
-## Публикуване и принос
+## Принос
 
-Стъпки за публикуване в GitHub: [docs/PUBLISH.md](docs/PUBLISH.md).
 Речник на термините: [docs/GLOSSARY.md](docs/GLOSSARY.md).
-QA контролен списък: [docs/QA.md](docs/QA.md).
-Чернова за запис в каталога на Hermes: [docs/catalog-entry.yaml](docs/catalog-entry.yaml).
 
 ## Лиценз
 
