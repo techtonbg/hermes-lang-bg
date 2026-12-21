@@ -1,0 +1,8 @@
+name: hermes-lang-bg
+version: 1.0.0
+requires_hermes: ">=1.0.0"
+description: Bulgarian (Български) language pack for Hermes Agent — Desktop and core UI strings. Static text catalogs only; no code runs, no network access.
+provides_locales:
+  - id: bg
+    endonym: Български
+    rtl: false
