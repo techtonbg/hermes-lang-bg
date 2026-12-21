@@ -39,7 +39,7 @@ Installing it never changes `display.language`; the user opts in explicitly.
 ### From GitHub (recommended)
 
 ```bash
-hermes plugins install https://github.com/<OWNER>/hermes-lang-bg
+hermes plugins install https://github.com/techtonbg/hermes-lang-bg
 hermes config set display.language bg
 ```
 
