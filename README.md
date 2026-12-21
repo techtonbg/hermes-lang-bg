@@ -81,8 +81,7 @@ hermes plugins update hermes-lang-bg
 - No network calls, no background processes, no credentials, no telemetry, no files read outside
   the plugin directory.
 - No runtime overrides of Hermes core; the only manifest declaration is `provides_locales`.
-Translation glossary: [docs/GLOSSARY.md](docs/GLOSSARY.md). QA checklist: [docs/QA.md](docs/QA.md).
-Catalog entry draft for the Hermes plugin catalog PR: [docs/catalog-entry.yaml](docs/catalog-entry.yaml).
+Translation glossary: [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
 ## License
 
