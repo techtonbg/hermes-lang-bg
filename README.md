@@ -9,7 +9,7 @@ Installing it never changes `display.language`; the user opts in explicitly.
 
 | | |
 |---|---|
-| Package version | 1.0.0 |
+| Package version | 1.1.0 |
 | Hermes compatibility | `requires_hermes: ">=1.0.0"` (validated on Hermes Agent v1.0.6, 2026.9.24) |
 | Locale id | `bg` (endonym: Български), LTR |
 | License | MIT (see `LICENSE`) |
@@ -21,7 +21,7 @@ Installing it never changes `display.language`; the user opts in explicitly.
 |------|---------|------|
 | `locales/bg.desktop.yaml` | Hermes Desktop / Webapp UI | 7 656 / 7 663 (99.9 %) |
 | `locales/bg.yaml` | Core (CLI, gateway, approvals, display, slash replies) | 3 592 / 3 592 (100 %) |
-| `locales/bg.tui.yaml` | TUI (`hermes --tui`) | not included — falls back to English |
+| `locales/bg.tui.yaml` | TUI (`hermes --tui`) | 1 471 / 1 471 (100 %) |
 
 - 7 desktop keys are not overridden because their English values are arrays / object-returning
   functions that the YAML overlay format cannot carry (`settings.backup.replaces`,
@@ -64,7 +64,7 @@ cp locales/bg.yaml locales/bg.desktop.yaml ~/.hermes/locales/
 ### Verify
 
 ```bash
-hermes plugins list                 # hermes-lang-bg 1.0.0, enabled
+hermes plugins list                 # hermes-lang-bg 1.1.0, enabled
 hermes config get display.language  # bg
 hermes plugins validate ./hermes-lang-bg
 ```
@@ -77,11 +77,14 @@ hermes plugins update hermes-lang-bg
 
 ## Disclosure (for catalog reviewers)
 
-- Static YAML catalogs (`locales/bg.yaml`, `locales/bg.desktop.yaml`) + no-op `__init__.py`.
+- Static YAML catalogs (`locales/bg.yaml`, `locales/bg.desktop.yaml`, `locales/bg.tui.yaml`) + no-op `__init__.py`.
 - No network calls, no background processes, no credentials, no telemetry, no files read outside
   the plugin directory.
 - No runtime overrides of Hermes core; the only manifest declaration is `provides_locales`.
-Translation glossary: [docs/GLOSSARY.md](docs/GLOSSARY.md).
+
+## Publishing / contributing
+
+Translation glossary: [docs/GLOSSARY.md](docs/GLOSSARY.md). QA checklist: [docs/QA.md](docs/QA.md).
 
 ## License
 

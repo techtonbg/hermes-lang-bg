@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Версия на пакета | 1.0.0 |
+| Версия на пакета | 1.1.0 |
 | Съвместимост | `requires_hermes: ">=1.0.0"` (проверено на Hermes Agent v1.0.6, 2026.9.24) |
 | Езиков код | `bg` (endonym: Български), LTR |
 | Лиценз | MIT (вж. `LICENSE`) |
@@ -21,7 +21,7 @@
 |------|-----------|---------|
 | `locales/bg.desktop.yaml` | Hermes Desktop / Webapp интерфейс | 7 656 / 7 663 (99,9 %) |
 | `locales/bg.yaml` | Ядро (CLI, gateway, одобрения, display, slash отговори) | 3 592 / 3 592 (100 %) |
-| `locales/bg.tui.yaml` | TUI (`hermes --tui`) | не е включен — пада на английски |
+| `locales/bg.tui.yaml` | TUI (`hermes --tui`) | 1 471 / 1 471 (100 %) |
 
 - 7 desktop ключа не са презаписани, защото стойностите им на английски са масиви/функции, които
   връщат обект — форматът на overlay не може да ги носи: `settings.backup.replaces`,
@@ -63,7 +63,7 @@ cp locales/bg.yaml locales/bg.desktop.yaml ~/.hermes/locales/
 ### Проверка
 
 ```bash
-hermes plugins list                 # hermes-lang-bg 1.0.0, enabled
+hermes plugins list                 # hermes-lang-bg 1.1.0, enabled
 hermes config get display.language  # bg
 hermes plugins validate ./hermes-lang-bg
 ```
@@ -76,15 +76,16 @@ hermes plugins update hermes-lang-bg
 
 ## Разкриване на поведението (за ревюъри в каталога)
 
-- Статични YAML каталози (`locales/bg.yaml`, `locales/bg.desktop.yaml`) + празен `__init__.py`.
+- Статични YAML каталози (`locales/bg.yaml`, `locales/bg.desktop.yaml`, `locales/bg.tui.yaml`) + празен `__init__.py`.
 - Без мрежови заявки, без фонови процеси, без идентификационни данни, без телеметрия, без четене
   на файлове извън папката на плъгина.
 - Без замяна на функции на ядрото на Hermes; единствената декларация в манифеста е
   `provides_locales`.
 
-## Принос
+## Публикуване и принос
 
 Речник на термините: [docs/GLOSSARY.md](docs/GLOSSARY.md).
+QA контролен списък: [docs/QA.md](docs/QA.md).
 
 ## Лиценз
 
