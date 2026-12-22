@@ -1,6 +1,12 @@
 # QA контролен списък — `hermes-lang-bg`
 
-## Какво е проверено при генерирането (v1.1.0)
+## Какво е проверено при генерирането (v1.2.0)
+
+- [x] Синхронизация с Hermes v1.0.8: преведени 64 нови desktop ключа + 5 нови core ключа;
+      премахнати 10 остарели desktop ключа. Desktop каталог: 7 710/7 716 ключа (6 непреводими —
+      масиви/обектни функции); core: 3 597/3 597; TUI: 1 471/1 471. Всички placeholders съвпадат,
+      ключовете са подмножество на `locales/_keys.desktop.json` / `en.yaml` / `_keys.tui.json`,
+      зареждат се през `i18n_layers.overlay_layer` с пълен паритет.
 
 - [x] TUI каталог `bg.tui.yaml`: 1 471/1 471 ключа (3/3 парчета валидни, placeholders съвпадат,
       ключовете съвпадат с `locales/_keys.tui.json`), зарежда се през `i18n_layers.overlay_layer`
@@ -20,11 +26,10 @@
 
 ## Известни ограничения
 
-- 7 desktop ключа остават на английски (стойностите в English са масиви/функции, връщащи обект —
+- 6 desktop ключа остават на английски (стойностите в English са масиви/функции, връщащи обект —
   overlay форматът е само текст):
-  `settings.backup.replaces`, `settings.backup.keeps`, `composer.newSessionPlaceholders`,
-  `composer.followUpPlaceholders`, `composer.portalPlaceholders`, `sidebar.projects.branchOff`,
-  `intro.custom`.
+  `composer.newSessionPlaceholders`, `composer.followUpPlaceholders`, `composer.portalPlaceholders`,
+  `settings.backup.pitchPoints`, `sidebar.projects.branchOff`, `intro.custom`.
 - TUI каталогът (`locales/bg.tui.yaml`) е включен от v1.1.0 (1 471/1 471 ключа).
 - Преводът е машинно генериран (LLM) и валидиран програмно; желателно е ревю от носител на езика.
 

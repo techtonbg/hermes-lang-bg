@@ -10,8 +10,8 @@
 
 | | |
 |---|---|
-| Версия на пакета | 1.1.0 |
-| Съвместимост | `requires_hermes: ">=1.0.0"` (проверено на Hermes Agent v1.0.6, 2026.9.24) |
+| Версия на пакета | 1.2.0 |
+| Съвместимост | `requires_hermes: ">=1.0.0"` (проверено на Hermes Agent v1.0.8, 2026.9.24) |
 | Езиков код | `bg` (endonym: Български), LTR |
 | Лиценз | MIT (вж. `LICENSE`) |
 
@@ -19,15 +19,14 @@
 
 | Файл | Повърхност | Ключове |
 |------|-----------|---------|
-| `locales/bg.desktop.yaml` | Hermes Desktop / Webapp интерфейс | 7 656 / 7 663 (99,9 %) |
-| `locales/bg.yaml` | Ядро (CLI, gateway, одобрения, display, slash отговори) | 3 592 / 3 592 (100 %) |
+| `locales/bg.desktop.yaml` | Hermes Desktop / Webapp интерфейс | 7 710 / 7 716 (99,9 %) |
+| `locales/bg.yaml` | Ядро (CLI, gateway, одобрения, display, slash отговори) | 3 597 / 3 597 (100 %) |
 | `locales/bg.tui.yaml` | TUI (`hermes --tui`) | 1 471 / 1 471 (100 %) |
 
-- 7 desktop ключа не са презаписани, защото стойностите им на английски са масиви/функции, които
-  връщат обект — форматът на overlay не може да ги носи: `settings.backup.replaces`,
-  `settings.backup.keeps`, `composer.newSessionPlaceholders`, `composer.followUpPlaceholders`,
-  `composer.portalPlaceholders`, `sidebar.projects.branchOff`, `intro.custom`. Те продължават да
-  работят с английските си стойности.
+- 6 desktop ключа не са презаписани, защото стойностите им на английски са масиви/функции, които
+  връщат обект — форматът на overlay не може да ги носи: `composer.newSessionPlaceholders`,
+  `composer.followUpPlaceholders`, `composer.portalPlaceholders`, `settings.backup.pitchPoints`,
+  `sidebar.projects.branchOff`, `intro.custom`. Те продължават да работят с английските си стойности.
 - Нови ключове от по-нови версии на Hermes падат на английски, докато пакетът не се обнови.
 - Всички placeholders (`{0}`, `{1}`, `{name}`, `%s`, `%d`, …), markdown/HTML тагове, нови редове и
   водещи/крайни интервали са проверени ключ по ключ срещу английския източник.
@@ -63,7 +62,7 @@ cp locales/bg.yaml locales/bg.desktop.yaml ~/.hermes/locales/
 ### Проверка
 
 ```bash
-hermes plugins list                 # hermes-lang-bg 1.1.0, enabled
+hermes plugins list                 # hermes-lang-bg 1.2.0, enabled
 hermes config get display.language  # bg
 hermes plugins validate ./hermes-lang-bg
 ```

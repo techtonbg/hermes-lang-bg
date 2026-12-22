@@ -9,8 +9,8 @@ Installing it never changes `display.language`; the user opts in explicitly.
 
 | | |
 |---|---|
-| Package version | 1.1.0 |
-| Hermes compatibility | `requires_hermes: ">=1.0.0"` (validated on Hermes Agent v1.0.6, 2026.9.24) |
+| Package version | 1.2.0 |
+| Hermes compatibility | `requires_hermes: ">=1.0.0"` (validated on Hermes Agent v1.0.8, 2026.9.24) |
 | Locale id | `bg` (endonym: Български), LTR |
 | License | MIT (see `LICENSE`) |
 | Bulgarian docs | [README.bg.md](README.bg.md) |
@@ -19,15 +19,14 @@ Installing it never changes `display.language`; the user opts in explicitly.
 
 | File | Surface | Keys |
 |------|---------|------|
-| `locales/bg.desktop.yaml` | Hermes Desktop / Webapp UI | 7 656 / 7 663 (99.9 %) |
-| `locales/bg.yaml` | Core (CLI, gateway, approvals, display, slash replies) | 3 592 / 3 592 (100 %) |
+| `locales/bg.desktop.yaml` | Hermes Desktop / Webapp UI | 7 710 / 7 716 (99.9 %) |
+| `locales/bg.yaml` | Core (CLI, gateway, approvals, display, slash replies) | 3 597 / 3 597 (100 %) |
 | `locales/bg.tui.yaml` | TUI (`hermes --tui`) | 1 471 / 1 471 (100 %) |
 
-- 7 desktop keys are not overridden because their English values are arrays / object-returning
-  functions that the YAML overlay format cannot carry (`settings.backup.replaces`,
-  `settings.backup.keeps`, `composer.newSessionPlaceholders`, `composer.followUpPlaceholders`,
-  `composer.portalPlaceholders`, `sidebar.projects.branchOff`, `intro.custom`). They keep working
-  with their English values.
+- 6 desktop keys are not overridden because their English values are arrays / object-returning
+  functions that the YAML overlay format cannot carry (`composer.newSessionPlaceholders`,
+  `composer.followUpPlaceholders`, `composer.portalPlaceholders`, `settings.backup.pitchPoints`,
+  `sidebar.projects.branchOff`, `intro.custom`). They keep working with their English values.
 - Keys added in newer Hermes releases fall back to English until the pack is updated.
 - All placeholders (`{0}`, `{1}`, `{name}`, `%s`, `%d`, …), markup, newlines and leading/trailing
   spaces were verified to match the English source key-by-key.
@@ -64,7 +63,7 @@ cp locales/bg.yaml locales/bg.desktop.yaml ~/.hermes/locales/
 ### Verify
 
 ```bash
-hermes plugins list                 # hermes-lang-bg 1.1.0, enabled
+hermes plugins list                 # hermes-lang-bg 1.2.0, enabled
 hermes config get display.language  # bg
 hermes plugins validate ./hermes-lang-bg
 ```
